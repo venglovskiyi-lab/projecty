@@ -1,0 +1,39 @@
+@media screen and (max-width: 768px) {
+   
+    nav {
+        text-align: center;
+        padding: 15px 10px;
+    }
+    nav a {
+        margin: 0 10px;
+        display: inline-block;
+    }
+
+ 
+    header {
+        padding: 20px 10px;
+    }
+    header h1 {
+        font-size: 22px; 
+    }
+    header div {
+        position: static;
+        margin: 15px auto 0 auto;
+        text-align: center;
+    }
+
+  
+    main {
+        padding: 10px;
+    }
+    main h2 {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+   
+    main div {
+        display: block;   
+        width: 100%;     
+        margin: 0 0 20px 0;
+}

@@ -1,0 +1,58 @@
+
+@media screen and (max-width: 768px) {
+    
+    
+    nav {
+        text-align: center;
+        padding: 15px 10px;
+    }
+    nav a {
+        margin: 0 10px;
+        display: inline-block;
+    }
+
+   
+    header div, 
+    header h1 {
+        display: block !important; 
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 10px auto !important;
+        text-align: center;
+    }
+    header div img {
+        width: 80% !important; 
+        max-width: 200px;
+    }
+    header h1 {
+        font-size: 20px !important; 
+        padding: 0 10px;
+    }
+
+    
+    main div {
+        display: block !important;         
+        width: 100% !important;
+        margin: 15px 0 !important;
+    }
+    main div img {
+        width: 90% !important; /
+        max-width: 320px;      
+        height: auto !important;
+    }
+    main h1 {
+        font-size: 18px !important;
+        margin: 15px auto !important;
+    }
+
+   
+    footer {
+        text-align: center !important;
+        padding: 20px 10px !important;
+    }
+    footer div img {
+        width: 40% !important;
+        max-width: 120px;
+        height: auto !important;
+    }
+}
